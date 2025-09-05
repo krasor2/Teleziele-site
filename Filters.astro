@@ -1,0 +1,7 @@
+---
+const { currentQuery = "" } = Astro.props;
+---
+<form method="get" class="searchbar" role="search">
+  <input type="search" name="q" placeholder="Szukaj roślin..." value={currentQuery} aria-label="Szukaj roślin" />
+  <button class="btn primary" type="submit">Szukaj</button>
+</form>

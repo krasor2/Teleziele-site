@@ -1,0 +1,66 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+locale: "pl"
+
+collections:
+  - name: "settings"
+    label: "Ustawienia"
+    files:
+      - name: "site"
+        label: "Ustawienia strony"
+        file: "content/settings/site.json"
+        fields:
+          - { label: "Włącz odliczanie", name: "countdownEnabled", widget: "boolean", default: true, required: false }
+          - label: "Data i godzina następnej dostawy"
+            name: "nextDeliveryISO"
+            widget: "datetime"
+            format: "YYYY-MM-DDTHH:mm:ssZ"
+            picker_utc: false
+          - { label: "Lokalizacja (opis)", name: "nextDeliveryLabel", widget: "string", required: false }
+
+  - name: "plants"
+    label: "Rośliny"
+    folder: "content/plants"
+    create: true
+    slug: "{{slug}}"
+    extension: "json"
+    format: "json"
+    fields:
+      - { label: "Nazwa (PL)", name: "name_pl", widget: "string" }
+      - { label: "Nazwa łacińska", name: "name_latin", widget: "string", required: false }
+      - { label: "Kategoria", name: "category", widget: "select", options: ["bylina","trawa","krzew","krzewinka","sezonowa","zioło"] }
+      - { label: "Cena (PLN)", name: "price", widget: "number", valueType: "float", required: false }
+      - { label: "Rozmiar doniczki", name: "pot_size", widget: "string", required: false }
+      - label: "Dostępność"
+        name: "availability"
+        widget: "select"
+        options: ["Dostępne","Mała ilość","Brak"]
+        default: "Dostępne"
+      - { label: "Cechy (badges)", name: "badges", widget: "list", required: false }
+      - label: "Pielęgnacja"
+        name: "care"
+        widget: "object"
+        required: false
+        fields:
+          - { label: "Światło", name: "light", widget: "string", required: false }
+          - { label: "Podlewanie", name: "water", widget: "string", required: false }
+          - { label: "Mrozoodporność", name: "hardiness", widget: "string", required: false }
+          - { label: "pH gleby", name: "soil_ph", widget: "string", required: false }
+          - { label: "Wysokość", name: "height", widget: "string", required: false }
+          - { label: "Szerokość", name: "spread", widget: "string", required: false }
+          - { label: "Kwitnienie (miesiące)", name: "bloom_months", widget: "list", required: false }
+      - label: "Zdjęcie"
+        name: "image"
+        widget: "object"
+        required: false
+        fields:
+          - { label: "Plik obrazu", name: "src", widget: "image", required: false }
+          - { label: "Licencja / źródło", name: "license", widget: "string", required: false }
+      - { label: "Notatki (wewnętrzne)", name: "notes", widget: "text", required: false }
+
+# Hint: włącz Netlify Identity + Git Gateway w panelu Netlify.

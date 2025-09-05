@@ -1,0 +1,5 @@
+import React from 'react';
+export function IconSun(){return (<svg className="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4V2m0 20v-2m8-8h2M2 12h2m13.657 6.343 1.414 1.414M4.929 4.929 6.343 6.343m0 11.314-1.414 1.414m13.728-13.728-1.414 1.414" stroke="currentColor" strokeWidth="2" fill="none" strokeLinecap="round"/><circle cx="12" cy="12" r="4" fill="currentColor"/></svg>)}
+export function IconDroplet(){return (<svg className="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2s7 7.58 7 12a7 7 0 1 1-14 0C5 9.58 12 2 12 2Z" fill="currentColor"/></svg>)}
+export function IconSnow(){return (<svg className="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07" stroke="currentColor" strokeWidth="2"/></svg>)}
+export function IconLeaf(){return (<svg className="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21s6-1 10-5 5-10 5-10-6 1-10 5-5 10-5 10Z" fill="currentColor"/></svg>)}

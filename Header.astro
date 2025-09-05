@@ -1,0 +1,20 @@
+---
+const links = [
+  { href: "/katalog", label: "Katalog" },
+  { href: "/kontakt", label: "Kontakt" }
+];
+---
+<header class="site">
+  <div class="container">
+    <nav class="top">
+      <a class="logo" href="/">
+        <img src="/logo.svg" alt="Tele‑Ziele logo" />
+        <span>Tele‑Ziele</span>
+      </a>
+      <div class="kit">
+        {links.map(l => <a class="btn ghost" href={l.href}>{l.label}</a>)}
+        <a class="btn" href="/admin/">🔑 Tryb właściciela</a>
+      </div>
+    </nav>
+  </div>
+</header>

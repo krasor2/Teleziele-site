@@ -1,0 +1,25 @@
+{
+  "slug": "bukszpan-wieczniezielony",
+  "name_pl": "Bukszpan wieczniezielony",
+  "name_latin": "Buxus sempervirens",
+  "category": "krzew",
+  "price": 3,
+  "pot_size": "P9",
+  "availability": "Brak",
+  "badges": [
+    "zimozielona"
+  ],
+  "care": {
+    "light": "półcień/cień",
+    "water": "umiarkowane",
+    "hardiness": "do -25°C",
+    "soil_ph": "obojętna",
+    "height": "50–100 cm",
+    "spread": "50–100 cm",
+    "bloom_months": []
+  },
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Buxus_sempervirens_LC0062.jpg",
+    "license": "CC BY-SA"
+  }
+}

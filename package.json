@@ -1,0 +1,17 @@
+{
+  "name": "teleziele-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/react": "^4.2.0",
+    "@astrojs/netlify": "^5.4.0",
+    "astro": "^4.14.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

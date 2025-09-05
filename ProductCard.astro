@@ -1,0 +1,33 @@
+---
+import React from 'react';
+import { IconSun, IconDroplet, IconSnow, IconLeaf } from './Icon';
+const { plant } = Astro.props;
+const availability = (a) => {
+  if(a === 'Dostępne') return {label:'Dostępne', cls:'green'};
+  if(a === 'Mała ilość') return {label:'Mała ilość', cls:'amber'};
+  return {label:'Brak', cls:'red'};
+};
+const avail = availability(plant.availability || 'Dostępne');
+---
+<article class="card product" itemScope itemType="https://schema.org/Product">
+  <img src={plant.image?.src || 'https://picsum.photos/400/300?blur=2'} alt={plant.name_pl} loading="lazy" decoding="async" />
+  <div class="meta">
+    <h3 itemProp="name">{plant.name_pl}</h3>
+    <span class={`badge ${avail.cls}`} itemProp="availability">{avail.label}</span>
+  </div>
+  <p class="small">{plant.name_latin}</p>
+  <div class="kit">
+    <span class="badge">Doniczka {plant.pot_size}</span>
+    {plant.price && <span class="badge">{Intl.NumberFormat('pl-PL',{style:'currency',currency:'PLN'}).format(plant.price)}</span>}
+  </div>
+  <div class="icons">
+    {/* przykładowa ikonografia */}
+    <IconSun />{plant.care?.light || 'słońce/półcień'}
+    <IconDroplet />{plant.care?.water || 'umiark.'}
+    <IconSnow />{plant.care?.hardiness || 'mroz.'}
+    <IconLeaf />{(plant.badges||[]).slice(0,2).join(', ')}
+  </div>
+  <meta itemProp="sku" content={plant.sku || plant.slug || plant.name_pl} />
+  <link itemProp="image" href={plant.image?.src || ''} />
+  {plant.price && <meta itemProp="offers" itemScope itemType="https://schema.org/Offer" />}
+</article>

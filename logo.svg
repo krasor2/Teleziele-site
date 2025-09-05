@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60">
+  <rect width="240" height="60" rx="10" fill="#f0f7ef"/>
+  <text x="20" y="38" font-size="28" font-family="Arial Black" fill="#e11d48">T</text>
+  <text x="44" y="38" font-size="28" font-family="Arial" fill="#14532d">ele‑Ziele</text>
+  <path d="M100 45c12-12 18-22 21-27 1.5-2.5 3.5-2.5 5 0 3 5 9 15 21 27" stroke="#14532d" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

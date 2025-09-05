@@ -1,0 +1,29 @@
+{
+  "slug": "aster-nowy-angielski",
+  "name_pl": "Aster nowoangielski",
+  "name_latin": "Symphyotrichum novae-angliae",
+  "category": "bylina",
+  "price": 10,
+  "pot_size": "P12",
+  "availability": "Mała ilość",
+  "badges": [
+    "miododajna"
+  ],
+  "care": {
+    "light": "słońce",
+    "water": "umiarkowane",
+    "hardiness": "do -30°C",
+    "soil_ph": "obojętna",
+    "height": "80–120 cm",
+    "spread": "40–60 cm",
+    "bloom_months": [
+      "VIII",
+      "IX",
+      "X"
+    ]
+  },
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Aster_novae-angliae1.jpg",
+    "license": "CC BY-SA"
+  }
+}

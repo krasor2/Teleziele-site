@@ -1,0 +1,30 @@
+{
+  "slug": "hebe-veronica",
+  "name_pl": "Hebe",
+  "name_latin": "Veronica (Hebe)",
+  "category": "krzewinka",
+  "price": 20,
+  "pot_size": "P13",
+  "availability": "Dostępne",
+  "badges": [
+    "zimozielona",
+    "miododajna"
+  ],
+  "care": {
+    "light": "słońce/półcień",
+    "water": "umiarkowane",
+    "hardiness": "do -10°C",
+    "soil_ph": "lekko kwaśna",
+    "height": "30–50 cm",
+    "spread": "30–40 cm",
+    "bloom_months": [
+      "VI",
+      "VII",
+      "VIII"
+    ]
+  },
+  "image": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Hebe_pinguifolia.jpg",
+    "license": "CC BY-SA"
+  }
+}

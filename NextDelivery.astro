@@ -1,0 +1,28 @@
+---
+import Countdown from "./Countdown";
+import settings from "../../content/settings/site.json";
+
+const enabled = settings.countdownEnabled && !!settings.nextDeliveryISO;
+const iso = settings.nextDeliveryISO || "";
+const label = settings.nextDeliveryLabel || "";
+function fmtDatePL(iso) {
+  try {
+    const d = new Date(iso);
+    return d.toLocaleString("pl-PL", { dateStyle: "long", timeStyle: "short", timeZone: "Europe/Warsaw" });
+  } catch {
+    return iso;
+  }
+}
+---
+{enabled && (
+  <section class="next-delivery-card card">
+    <div class="next-delivery-head">
+      <h2>Następna dostawa{label ? ` – ${label}` : ""}</h2>
+      <time datetime={iso} class="sr-only">{fmtDatePL(iso)}</time>
+    </div>
+    <Countdown targetISO={iso} client:visible />
+    <noscript>
+      <p class="next-delivery-noscript">Plan: <strong>{fmtDatePL(iso)}</strong></p>
+    </noscript>
+  </section>
+)}
